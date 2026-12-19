@@ -1,4 +1,4 @@
-# wildscan2fpvtrackside（ws2trackside）
+# widscan2fpvtrackside（ws2trackside）
 
 TinyRH と同じ構成（Waveshare ESP32-P4-ETH + XIAO ESP32-C5）で、C5 の受信ファームを
 [Widscan58](https://github.com/CapnBry/widscan58)（CapnBry、GPL-3.0）にした FPVTrackside 用のラップタイマー。
