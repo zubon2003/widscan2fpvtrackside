@@ -1,0 +1,13 @@
+## ESP-IDF v6.0 で IDF 本体から外れたコンポーネント (v5.x では本体同梱なので無視される)
+dependencies:
+  idf: ">=5.4"
+  espressif/cjson:
+    version: "^1.7.19"
+    rules:
+      - if: "idf_version >=6.0"
+  espressif/ip101:
+    version: "*"
+    rules:
+      - if: "idf_version >=6.0"
+  espressif/mdns:
+    version: "*"
